@@ -24,16 +24,7 @@ npm run dev
 
 Open the Vite URL printed in the terminal (normally http://localhost:5173).
 
-## Demo accounts
-
-| Role | Email | Password |
-|---|---|---|
-| Citizen | citizen@civicpulse.demo | demo123 |
-| Administrator | admin@civicpulse.demo | admin123 |
-| Field officer | officer@civicpulse.demo | officer123 |
-
-New citizen registration is also available. Demo passwords are stored in `db.json` only to teach mock authentication. This is **not production security**.
-
+git add .
 ## Features
 
 - Citizen/admin/officer demo roles, registration, login, protected routes and persistent session.
