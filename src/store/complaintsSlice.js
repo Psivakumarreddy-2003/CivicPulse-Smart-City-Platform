@@ -1,0 +1,3 @@
+import {createSlice} from '@reduxjs/toolkit';
+const slice=createSlice({name:'complaints',initialState:{items:[],loading:false,error:null},reducers:{setComplaints:(s,a)=>{s.items=a.payload;s.error=null},setLoading:(s,a)=>{s.loading=a.payload},setError:(s,a)=>{s.error=a.payload},patchComplaint:(s,a)=>{const i=s.items.findIndex(x=>String(x.id)===String(a.payload.id));if(i>=0)s.items[i]={...s.items[i],...a.payload.changes}}}});
+export const {setComplaints,setLoading,setError,patchComplaint}=slice.actions;export default slice.reducer;

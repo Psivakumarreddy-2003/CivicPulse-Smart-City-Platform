@@ -1,0 +1,8 @@
+import {Link} from 'react-router-dom';
+export function Spinner(){return <div className="spinner" role="status">Loading…</div>}
+export function ErrorMessage({message}){return message?<p className="error" role="alert">{message}</p>:null}
+export function Empty({text='Nothing here yet.'}){return <div className="empty">{text}</div>}
+export function Stat({label,value,accent}){return <div className="stat card"><span>{label}</span><strong style={{color:accent||'var(--ink)'}}>{value}</strong></div>}
+export function Status({value}){return <span className={`status ${value}`}>{value?.replace('-',' ')}</span>}
+export function ComplaintCard({item,onVote}){return <article className="card complaint-card"><div className="card-top"><span className="tag">{item.category}</span><Status value={item.status}/></div><h3><Link to={`/complaints/${item.id}`}>{item.title}</Link></h3><p>{item.description}</p><div className="muted small">⌖ {item.location||'Location not specified'} · {new Date(item.createdAt).toLocaleDateString()}</div><div className="card-bottom"><span className={`priority ${item.priority}`}>{item.priority} priority</span><button className="btn subtle small-btn" onClick={()=>onVote?.(item)}>▲ {item.votes||0}</button><Link className="text-link" to={`/complaints/${item.id}`}>View details →</Link></div></article>}
+export function Modal({title,children,onClose}){return <div className="modal-backdrop" role="presentation" onMouseDown={onClose}><section className="modal card" role="dialog" aria-modal="true" aria-label={title} onMouseDown={e=>e.stopPropagation()}><div className="modal-head"><h2>{title}</h2><button className="icon-btn" onClick={onClose} aria-label="Close">×</button></div>{children}</section></div>}

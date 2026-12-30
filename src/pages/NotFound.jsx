@@ -1,0 +1,1 @@
+import {Link} from 'react-router-dom';export default function NotFound(){return <div className="empty-page"><span className="eyebrow">404 · PAGE NOT FOUND</span><h1>This street doesn't exist.</h1><p className="muted">The page may have moved or the address may be incorrect.</p><Link className="btn primary" to="/">Return home</Link></div>}

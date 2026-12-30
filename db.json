@@ -1,0 +1,175 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Siva Kumar Reddy",
+      "email": "citizen@civicpulse.demo",
+      "password": "demo123",
+      "role": "citizen"
+    },
+    {
+      "id": "2",
+      "name": "Admin User",
+      "email": "admin@civicpulse.demo",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "3",
+      "name": "Ravi Officer",
+      "email": "officer@civicpulse.demo",
+      "password": "officer123",
+      "role": "officer"
+    }
+  ],
+  "officers": [
+    {
+      "id": "o1",
+      "name": "Ravi Kumar",
+      "zone": "North Zone"
+    },
+    {
+      "id": "o2",
+      "name": "Priya Sharma",
+      "zone": "Central Zone"
+    },
+    {
+      "id": "o3",
+      "name": "Arun Das",
+      "zone": "South Zone"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "101",
+      "title": "Large pothole near college",
+      "description": "A deep pothole is making the road unsafe for two-wheelers.",
+      "category": "Roads",
+      "priority": "high",
+      "status": "in-progress",
+      "userId": "1",
+      "assignedTo": "o1",
+      "votes": 12,
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "location": "Abids, Hyderabad",
+      "createdAt": "2026-12-20T09:00:00.000Z",
+      "image": ""
+    },
+    {
+      "id": "102",
+      "title": "Streetlight not working",
+      "description": "The streetlight near the bus stop has been off for three nights.",
+      "category": "Streetlights",
+      "priority": "medium",
+      "status": "resolved",
+      "userId": "1",
+      "assignedTo": "o1",
+      "votes": 8,
+      "latitude": 17.392,
+      "longitude": 78.481,
+      "location": "Nampally, Hyderabad",
+      "createdAt": "2026-12-21T11:00:00.000Z",
+      "image": ""
+    },
+    {
+      "id": "103",
+      "title": "Garbage overflow",
+      "description": "Waste bins are overflowing and need collection.",
+      "category": "Garbage",
+      "priority": "critical",
+      "status": "resolved",
+      "userId": "1",
+      "assignedTo": "o2",
+      "votes": 20,
+      "latitude": 17.378,
+      "longitude": 78.49,
+      "location": "Koti, Hyderabad",
+      "createdAt": "2026-12-18T07:00:00.000Z",
+      "image": ""
+    },
+    {
+      "id": "104",
+      "title": "Water leakage on main road",
+      "description": "Water is flowing continuously from a damaged pipe.",
+      "category": "Water leakage",
+      "priority": "high",
+      "status": "reported",
+      "userId": "1",
+      "assignedTo": null,
+      "votes": 5,
+      "latitude": 17.4,
+      "longitude": 78.47,
+      "location": "Himayatnagar, Hyderabad",
+      "createdAt": "2026-12-22T08:00:00.000Z",
+      "image": ""
+    },
+    {
+      "category": "Streetlights",
+      "priority": "high",
+      "title": "Broken streetlight near college",
+      "description": "Streetlight is not working at night, creating problems for pedestrians.",
+      "latitude": "17.49257883756965",
+      "longitude": "78.39831239343941",
+      "location": "17.49258, 78.39831",
+      "id": "1798625544310",
+      "userId": "1",
+      "status": "reported",
+      "votes": 2,
+      "assignedTo": null,
+      "createdAt": "2026-12-30T10:12:24.310Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "c1",
+      "complaintId": "101",
+      "userId": "2",
+      "userName": "Admin User",
+      "text": "The road team has been notified.",
+      "createdAt": "2026-12-21T08:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "userId": "1",
+      "message": "Your report #102 is now in progress.",
+      "read": true,
+      "createdAt": "2026-12-21T11:05:00.000Z"
+    }
+  ],
+  "bookmarks": [],
+  "activityLogs": [
+    {
+      "complaintId": "1798625544310",
+      "action": "Report submitted",
+      "createdAt": "2026-12-30T10:12:24.390Z",
+      "id": 1
+    },
+    {
+      "complaintId": "101",
+      "action": "Updated: assignedTo o1",
+      "createdAt": "2026-12-30T10:20:44.987Z",
+      "id": 2
+    },
+    {
+      "complaintId": "101",
+      "action": "Updated: status in-progress",
+      "createdAt": "2026-12-30T10:20:54.813Z",
+      "id": 3
+    },
+    {
+      "complaintId": "1798625544310",
+      "action": "Updated: status in-progress",
+      "createdAt": "2026-12-30T10:21:00.455Z",
+      "id": 4
+    },
+    {
+      "complaintId": "1798625544310",
+      "action": "Updated: status reported",
+      "createdAt": "2026-12-30T10:21:03.481Z",
+      "id": 5
+    }
+  ]
+}
