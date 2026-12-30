@@ -8,7 +8,8 @@ Requirements: Node.js 18+ and npm.
 
 ```bash
 npm install
-cp .env.example .env   # optional; default API is http://localhost:3001
+# Windows PowerShell
+Copy-Item .env.example .env   # optional; default API is http://localhost:3001
 ```
 
 Open **two terminals** in this folder:
